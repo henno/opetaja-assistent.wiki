@@ -1,1 +1,1 @@
-Welcome to the opetaja-assistent wiki!
+Welcome to the opetaja-assistent wiki
